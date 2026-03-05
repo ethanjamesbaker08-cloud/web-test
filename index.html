@@ -1,0 +1,269 @@
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+  <title>Burnley Community Arts Festival</title>
+  <meta name="description" content="Burnley Community Arts Festival - food stalls, paintings, face painting, dancing, parade, street performances, and body art.">
+  <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body> <!-- Visible page content -->
+  <a class="skip-link" href="#main">Skip to main content</a> <!-- Accessibility shortcut -->
+
+  <div class="main-wrapper"> <!-- Centres page / limits width -->
+
+    <header class="topbar"> <!-- Logo + navigation -->
+      <div class="topbar-inner">
+        <a class="brand" href="./index.html" aria-label="Burnley Community Arts Festival home">
+          <span class="logo-badge">
+            <img class="brand-logo" src="./logo.png" alt="Burnley Community Arts Festival logo">
+          </span>
+          <span class="brand-text">Burnley <span class="highlight">Community Arts</span> Festival</span>
+        </a>
+
+        <details class="nav-mobile"> <!-- Dropdown menu (works without JS) -->
+          <summary class="menu-btn">☰ Menu</summary>
+          <nav class="nav-panel" aria-label="Primary">
+            <a href="./index.html" aria-current="page">Home</a>
+            <a href="./about.html">About Us</a>
+            <a href="./events.html">Upcoming Events</a>
+            <a href="./artists.html">Artists &amp; Gallery</a>
+            <a class="nav-cta" href="./get-involved.html">Get Involved</a>
+            <a href="./references.html">References</a>
+          </nav>
+        </details>
+      </div>
+    </header>
+
+    <main id="main"> <!-- Main page content -->
+
+      <section class="hero hero-home" aria-label="Festival introduction">
+        <div class="hero-content">
+          <p class="kicker">New annual non-profit event</p>
+          <h1><span class="highlight">Burnley</span> Community Arts Festival</h1>
+
+          <p class="lead">
+            A weekend celebrating local creativity - food stalls, paintings, face painting, dancing, parade routes,
+            street performances, and safe body art demonstrations.
+          </p>
+
+          <div class="hero-meta">
+            <span class="pill">Sat–Sun</span>
+            <span class="pill">Burnley Town Centre</span>
+            <span class="pill">Free + Ticketed Workshops</span>
+          </div>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="./events.html">View the schedule</a>
+            <a class="btn btn-ghost" href="./get-involved.html">Apply / Volunteer</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-head">
+          <h2>What’s On</h2>
+          <p>Explore the festival zones and plan your day.</p>
+        </div>
+
+        <div class="photo-strip">
+          <figure class="photo-card">
+            <img src="food.jpg" alt="Food stall serving festival visitors">
+            <figcaption><strong>Food Stalls</strong> - local vendors, street food, sweet treats.</figcaption>
+          </figure>
+
+          <figure class="photo-card">
+            <img src="gallery.jpg" alt="Paintings displayed in an exhibition space">
+            <figcaption><strong>Paintings &amp; Exhibitions</strong> - pop-up galleries and showcases.</figcaption>
+          </figure>
+
+          <figure class="photo-card">
+            <img src="performance.jpg" alt="Street performer entertaining a crowd">
+            <figcaption><strong>Street Performances</strong> - buskers, spoken word, pop-up acts.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-head">
+          <h2>Festival Zones</h2>
+          <p>Zones across the town centre with performances, stalls, and activities happening throughout the day.</p>
+        </div>
+
+        <div class="cards">
+          <article class="card">
+            <img class="card-img" src="painting.jpg" alt="Artist painting on a canvas">
+            <h3>Art &amp; Paintings</h3>
+            <p>Canvas work, illustration, photography, and community displays across pop-up venues.</p>
+            <ul>
+              <li>Local artist showcases</li>
+              <li>Student and community displays</li>
+              <li>Live demos at set times</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <img class="card-img" src="bodyart.jpg" alt="Colourful face painting example">
+            <h3>Body Art &amp; Face Painting</h3>
+            <p>Creative designs using safe materials, with hygiene rules and artist-led sessions.</p>
+            <ul>
+              <li>Kids’ face painting</li>
+              <li>Body art demonstrations</li>
+              <li>Busy times = bookable slots</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <img class="card-img" src="dance.jpg" alt="Dance performance in a public space">
+            <h3>Dancing &amp; Parade</h3>
+            <p>Dance showcases, parade route highlights, and community performances.</p>
+            <ul>
+              <li>Opening parade</li>
+              <li>Stage showcases</li>
+              <li>Short roaming sets</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <img class="card-img" src="food.jpg" alt="Festival food vendor">
+            <h3>Food &amp; Market</h3>
+            <p>Street food, craft stalls, and local vendors with seating nearby.</p>
+            <ul>
+              <li>Local businesses supported</li>
+              <li>Dietary options where possible</li>
+              <li>Best time: before lunchtime</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-head">
+          <h2>Schedule Preview</h2>
+          <p>Full details and locations are on the Upcoming Events page.</p>
+        </div>
+
+        <div class="table-wrap" role="region" aria-label="Schedule preview table">
+          <table>
+            <thead>
+              <tr>
+                <th>Time</th>
+                <th>Event</th>
+                <th>Area</th>
+                <th>Type</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>10:00</td>
+                <td>Opening Parade</td>
+                <td>Town Centre Route</td>
+                <td><span class="tag">Parade</span></td>
+              </tr>
+              <tr>
+                <td>12:00</td>
+                <td>Street Dance Showcase</td>
+                <td>Main Stage</td>
+                <td><span class="tag">Dance</span></td>
+              </tr>
+              <tr>
+                <td>14:00</td>
+                <td>Live Painting Demo</td>
+                <td>Pop-up Gallery</td>
+                <td><span class="tag">Art</span></td>
+              </tr>
+              <tr>
+                <td>16:00</td>
+                <td>Street Performers Hour</td>
+                <td>High Street</td>
+                <td><span class="tag">Live</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="cta-row">
+          <div class="cta-box">
+            <h3>Want to perform or run a stall?</h3>
+            <p>Apply for a slot, volunteer, or support the event as a local business.</p>
+            <a class="btn btn-ghost" href="./get-involved.html">Go to Get Involved</a>
+          </div>
+
+          <div class="cta-box">
+            <h3>Want to see featured artists?</h3>
+            <p>Explore the gallery and the types of work showcased across the festival.</p>
+            <a class="btn btn-ghost" href="./artists.html">Go to Artists &amp; Gallery</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-head">
+          <h2>Plan Your Visit</h2>
+          <p>Key information for visitors.</p>
+        </div>
+
+        <div class="two-col">
+          <article class="card">
+            <h3>Getting Here</h3>
+            <p>
+              The festival takes place around Burnley town centre with pop-up venues within walking distance.
+              On the day, signage and volunteers help visitors find zones and stages.
+            </p>
+            <ul>
+              <li>Arrive early for the parade</li>
+              <li>Comfortable shoes recommended</li>
+              <li>Busiest time: mid-afternoon</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Accessibility &amp; Safety</h3>
+            <p>
+              We aim to keep routes clear and information easy to read. Seating areas and a quiet space are available
+              for visitors who need a break.
+            </p>
+            <ul>
+              <li>Clearly marked zones</li>
+              <li>Family-friendly activities</li>
+              <li>Safe materials for face/body art</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section faq" aria-label="Frequently asked questions">
+        <div class="section-head">
+          <h2>FAQ</h2>
+          <p>Short answers to common questions.</p>
+        </div>
+
+        <details>
+          <summary>Is the festival free?</summary>
+          <p>Many areas are free to enter. Some workshops may have limited tickets or small fees to cover materials.</p>
+        </details>
+
+        <details>
+          <summary>Can I apply to perform or run a stall?</summary>
+          <p>Yes - applications are on the Get Involved page.</p>
+        </details>
+
+        <details>
+          <summary>What kinds of art are included?</summary>
+          <p>Paintings, illustration, photography, community art, dance, parade performances, street performance, and body art.</p>
+        </details>
+      </section>
+
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <p>© 2025 Burnley Community Arts Festival</p>
+        <p class="small muted"><a href="./references.html">Image credits &amp; references</a></p>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
